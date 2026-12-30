@@ -1,0 +1,35 @@
+# Build output
+target/
+.anchor/
+test-ledger/
+node_modules/
+dist/
+*.so
+*.log
+
+# Keypairs and wallets
+*keypair*.json
+*-keypair.json
+*wallet*.json
+id.json
+*.pem
+*.key
+
+# Environment files
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
